@@ -5,61 +5,56 @@ slug: enrichment
 ---
 # Before & After School Enrichment
 
-Registration for the fall session of on-campus enrichment classes opens soon!
+Registration for the **winter session** of on-campus enrichment classes opens soon!
 
-PTA member priority registration links go out by email on 9/11 at 8:00am — be sure to sign up for your 26/27 school year [PTA membership](membership.html) by 9/10 to be included. General registration will be sent in the PTA newsletter on 9/14.
+**PTA member priority registration** links will be sent by email on **December 11 at 8:00 a.m.** — make sure your 2026–2027 [PTA membership](membership.html) is current to be included. **General registration** links will be shared in the PTA newsletter on **December 14**.
 
-All classes need a parent volunteer. The class volunteer receives free tuition and guaranteed placement! We still need a volunteer for Bricks 4 Kidz: Lego Engineering, Art, and Hockey. If you'd like to volunteer or have questions, email [enrichment@mybenfranklinpta.org](mailto:enrichment@mybenfranklinpta.org).
+![Winter enrichment classes schedule](assets/images/winter-enrichment-classes.jpg)
+
+## 🙋 Parent Volunteers Needed!
+
+All classes need a parent volunteer. The class volunteer receives **free tuition for their child and guaranteed placement!** Please note: classes will be canceled if volunteers are not found. If you'd like to volunteer or have questions, email [enrichment@mybenfranklinpta.org](mailto:enrichment@mybenfranklinpta.org).
+
+## Class Schedule
+
+| Class | Grades | Day & Time | Dates | Cost |
+| --- | --- | --- | --- | --- |
+| Mad Science: Crazy Chemworks | 1–5 | Mondays, 4:00–5:00 p.m. (after school) | Jan 11 – Mar 15 (no class Jan 18 & Feb 15) | $296 |
+| Bricks 4 Kidz: Lego Engineering | K–5 | Tuesdays, 4:00–5:15 p.m. (after school) | Jan 12 – Mar 16 (no class Jan 26) | $192 |
+| Excel with Chess: Chess Club | K–5 | Wednesdays, 8:00–9:05 a.m. (before school) | Jan 13 – Mar 17 | $230 |
+| Ashley Hale Art | K–5 | Wednesdays, 2:30–3:30 p.m. (after school) | Jan 13 – Mar 17 | $335 |
+| B&B Training Solutions: Basketball | 1–3 | Wednesdays, 2:30–3:30 p.m. (after school) | Jan 13 – Mar 17 | $225 |
+| Little Coders: Robotics | K–2 | Thursdays, 8:00–9:00 a.m. (before school) | Jan 14 – Mar 18 (no class Jan 28 & Feb 11) | $249 |
+| Robotics: Intro | 3–5 | Thursdays, 4:00–5:00 p.m. (after school) | Jan 14 – Mar 18 (no class Jan 28 & Feb 11) | $249 |
+| Ashley Hale Art | K–5 | Fridays, 4:00–5:00 p.m. (after school) | Jan 15 – Mar 19 (no class Jan 29, Feb 12 & Mar 12) | $235 |
+
+## 🧪 Mad Science: Crazy Chemworks
+
+Get ready for a hands-on science adventure! Each week, kids will mix, fizz, and experiment with exciting chemistry activities like slime, glowing reactions, and bubbling concoctions. They'll explore chemical reactions, states of matter, and lab safety while learning to use real science tools like beakers and pH paper. Best of all, students will bring home fun science tools and materials each week to continue the discovery at home!
 
 ## 🧱 Bricks 4 Kidz: Lego Engineering
 
-Grades K - 5
-Tuesdays 4:00pm- 5:00pm
-Sep 29 - Dec 8
-Cost: TBD / 11 week session (We are working with the vendor to finalize the cost)
+Bring creativity to life with hands-on STEAM learning! Students will explore robotics and engineering through LEGO Technic, following a fun 9-week curriculum to build unique projects, connect motors and batteries, and watch their creations come to life. Along the way, they'll develop problem-solving, creativity, and critical-thinking skills.
 
-STEAM Based Hand's-on Learning Jr. Robotics using LEGO Technic Tools.
-These classes deliver play that's fun, educational, and enriching for each child. We follow a 11 week theme with guided instructions for kids to build a project, connect it to a motor and battery and watch their vision come to life. What better way to give kids hands-on fun while they learn practical ways to apply STEAM concepts?!
+## ♟️ Excel with Chess: Chess Club
 
-## ♟️ Excel with Chess: Ben Franklin Chess Club
+Students will build their chess skills through weekly lessons, practice games, and friendly in-class tournaments. The first session includes a skill assessment to determine each student's experience level, so groups can be tailored to keep everyone challenged and learning new strategies each week.
 
-Grades K-5
-Wednesdays 8:00am - 9:05am (BEFORE SCHOOL)
-Sept 30 - Dec 9 (no class Nov 11)
-$220 / 10 week session
+## 🎨 Ashley Hale Art
 
-Welcome back to chess club at Ben Franklin Elementary! Each class will have check-in, lessons, practice play, and an in class tournament round. We ensure that all kids are being challenged and learning something new each week. Our first class we will be assessing all of the students to see what level everyone is at. Based on these assessments, we may have multiple groups. This will also give us an idea what key chess strategies we will be learning throughout each session. Students are dismissed to school at 9:05am.
+Let your child's creativity shine! This 10-week art program introduces students to a variety of art forms, including painting, drawing, sculpture, ceramics, mixed media, comics, and printmaking. Each 60-minute class explores new techniques and traditional art skills through fun, hands-on projects. All supplies are included, along with two ceramic firings. Each student receives an artist portfolio to store their work and will take home their completed portfolio and 3D creations on the final day!
 
-## 🏒 McVander Hockey: Ball Hockey
+## 🏀 B&B Training Solutions: Basketball
 
-Grades K-5
-Thursdays 8:00am-9:00am (BEFORE SCHOOL)
-Oct 1 - Dec 10 (no class Oct 29 - Nov 26)
-$225 / 9 class session
+Get ready to dribble, shoot, and build confidence on the court! B&B Training Solutions provides fun and safe basketball training while emphasizing teamwork, respect, and sportsmanship. Through a game-based curriculum focused on fundamental skills, students will enjoy a positive introduction to sports. Players of all skill levels are welcome! B&B coaches bring years of experience across multiple levels of play, including collegiate and professional basketball in the EuroLeague.
 
-McVander Hockey is all about having fun!
-We don't keep score and we don't do traditional drills—instead, we play!
-Students will be grouped by size and ability to create a fun and positive environment for everyone.
-Each class begins with 10 minutes of exploratory play, followed by the kids deciding what we do!
-Depending on the day, activities might include:
+## 🤖 Little Coders: Robotics
 
-- Scrimmages
-- Kids vs. Coaches
-- Radar-gun shooting challenges
-- 1 vs. Goalie breakaways
-- And plenty of creative, free-play hockey!
+Introduce your child to the exciting world of robotics and coding! Through hands-on projects and visual programming, students will learn basic coding concepts like sequences, events, and loops. They'll bring their robots to life by programming them to play music, flash lights, navigate mazes, respond to sounds, and detect obstacles.
 
-Classes will take place outdoors under the covered basketball court.
-The goal is to get moving, have fun, build confidence, and love playing hockey!
+## ⚙️ Robotics: Intro
 
-## 🎨 Ashley Hale Art: After School Art Class
-
-Grades K - 5
-Wed, 2:30pm-3:30pm
-Sept 23 - Dec 9 (no class Nov 11 and Nov 25)
-$325 / 10 week session
-
-After school art classes are a young artist's dream conveniently taught at your students school following dismissal. During our 10 weeks of creating we'll be covering a breadth of art forms and foundations, such as but not limited to: painting, drawing, sculpture, fibers, ceramics, mixed media, design, comics, manga, and Printmaking. Each class is 60-min and every session focuses on a selection of traditional fine art skills using various media types thus resulting in endless different projects. This allows students to enjoy taking session after session for years and never having to worry about doing the exact same project twice. All supplies are provided including 2 ceramic firings: bisque and glaze. Students will be given a portfolio at the beginning of the session. With this they will learn to respect and store their masterpieces just like professional artists. Students will take home their full portfolio the last day of class along with any 3D creations.
+Get ready to code, create, and problem-solve! Students will learn the fundamentals of programming using a visual, block-based platform, exploring concepts like sequences, variables, and loops while programming their robots to avoid obstacles, respond to sounds, and navigate mazes.
 
 ## Questions?
 

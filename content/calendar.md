@@ -11,26 +11,26 @@ slug: calendar
 
 - **November 1 – December 10** — Lake Washington Schools Foundation [Winter Toy Drive](https://www.lwsf.org/winter-toy-drive)
 - **November 16 – December 1** — Pantry Pack Food Drive
-- **November 17** — Special General Membership Meeting, 6:00pm (online) — vote on a Drama Club EZ Grant
-- **November 17** — Executive Board Meeting, 6:30pm (online)
-- **November 19** — [International Night](international-night.html), 6:00–8:00pm
-- **November 20** — Staff Appreciation event
-- **November 25** — Half day
-- **November 26–27** — Thanksgiving Break, no school
 - **November 30** — 5th Grade Yearbook Cover Contest entries due
 
 ### December 2026
 
 - **December 3** — Hearing and Vision Screening, 9:00am–12:30pm ([volunteers needed](volunteering.html))
-- **December 10** — General Membership Meeting, 6:00pm (online)
+- **December 10** — General Membership Meeting, 6:00pm (in-person)
 - **December 10** — Executive Board Meeting, 6:30pm
 - **December 10** — Yearbook Cover Contest winner announced
-- **December 15** — Staff Appreciation event
+- **December 11** — Winter Wishes Gifting Program ends
+- **December 11** — Winter enrichment registration opens for PTA members (links sent by email at 8:00am)
+- **December 14** — General winter enrichment registration announced via the PTA newsletter
+- **December 15** — The Great Franklin Bake-Off for staff ([sign up](volunteering.html))
 - **December 21 – January 1** — Winter Break, no school
 
 ### January 2027
 
 - **January 4** — School resumes after Winter Break
+- **January 7** — Reflections: council-level semifinalists announced
+- **January 11** — Winter [enrichment classes](enrichment.html) begin (week of January 11)
+- **January 21–26** — Ben Franklin's Reflections winning entries on display at the Lake Washington Resource Center
 - **January 18** — MLK Day, no school
 - **January 26–29** — Book Fair (Secret Garden)
 - **January 26, 28, 29** — Half days, elementary conferences
@@ -38,6 +38,7 @@ slug: calendar
 
 ### February 2027
 
+- **All of February** — Reflections entries on display in the school library
 - **February 2** — Yearbook candid photos
 - **February 11–12** — Mid-Winter Break, no school
 - **February 15** — Presidents' Day, no school
@@ -114,6 +115,12 @@ slug: calendar
 - **November 6** — [Reflections Art Competition](reflections.html) entries due
 - **November 11** — Veterans Day, no school
 - **November 12** — [International Night](international-night.html) table sign-up deadline
+- **November 17** — Special General Membership Meeting, 6:00pm (online) — vote on a Drama Club EZ Grant
+- **November 17** — Executive Board Meeting, 6:30pm (online)
+- **November 19** — [International Night](international-night.html)
+- **November 20** — Staff Appreciation event
+- **November 25** — Half day
+- **November 26–27** — Thanksgiving Break, no school
 
 </details>
 
@@ -123,7 +130,7 @@ All PTA members are welcome to attend and vote.
 
 - September 4, 2026 at 10:00am (in-person)
 - November 17, 2026 at 6:00pm (online) — special meeting to vote on a Drama Club EZ Grant
-- December 10, 2026 at 6:00pm (online)
+- December 10, 2026 at 6:00pm (in-person)
 - March 16, 2027 at 6:00pm (online)
 - May 21, 2027 at 9:30am (in-person)
 

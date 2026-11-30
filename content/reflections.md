@@ -5,6 +5,13 @@ slug: reflections
 ---
 # Reflections Art Competition 2026-2027
 
+**Thank you to every student who submitted artwork!** We enjoyed looking at, listening to, and reading your beautiful pieces. Ben Franklin's winning entries have been sent to the council level for judging, and we expect to hear which ones advance to the semifinals on **January 7**.
+
+- **January 21–26** — Ben Franklin's winning entries will be on display at the Lake Washington Resource Center during operating hours.
+- **February** — All participating entries will be showcased in our school library.
+
+## About this year's competition
+
 **Theme: "What My Culture Means to Me"** — a National PTA arts competition. **Submissions are due Friday, November 6, 2026.**
 
 ![Reflections 2026-2027 flyer](assets/images/reflections-flyer.png)

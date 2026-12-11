@@ -45,3 +45,4 @@ See the [full calendar](calendar.html) for more dates, including PTA meetings.
 
 - [Volunteer Opportunities](volunteering.html)
 - [Become a PTA Member](membership.html)
+- [Share an Idea in Our Suggestion Box](suggestions.html)

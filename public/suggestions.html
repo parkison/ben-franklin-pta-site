@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suggestion Box · Ben Franklin PTA</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html"><img src="assets/images/eagle-logo.png" alt="Ben Franklin PTA eagle logo" class="brand-logo">Ben Franklin PTA</a>
+      <nav class="site-nav">
+        <ul>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">About</button>
+          <ul class="dropdown-menu">
+          <li><a href="mission.html">PTA Mission</a></li>
+          <li><a href="board.html">Board</a></li>
+          <li><a href="what-we-fund.html">What We Fund</a></li>
+          <li><a href="standing-rules.html">Standing Rules</a></li>
+          </ul>
+        </li>
+        <li class="nav-dropdown has-current">
+          <button type="button" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">Get Involved</button>
+          <ul class="dropdown-menu">
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="volunteering.html">Volunteer</a></li>
+          <li><a href="suggestions.html" aria-current="page">Suggestion Box</a></li>
+          </ul>
+        </li>
+        <li><a href="calendar.html">Calendar</a></li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">Programs</button>
+          <ul class="dropdown-menu">
+          <li><a href="donate.html">Fundraiser</a></li>
+          <li><a href="welcome-back-teachers.html">Welcome Back Teachers and Staff</a></li>
+          <li><a href="fall-family-night.html">Fall Family Night</a></li>
+          <li><a href="walk-to-school.html">Walk & Ride to School</a></li>
+          <li><a href="movie-night.html">Movie Night</a></li>
+          <li><a href="fall-fest.html">Franklin Fall Fest</a></li>
+          <li><a href="international-night.html">International Night</a></li>
+          <li><a href="enrichment.html">Enrichment Classes</a></li>
+          <li><a href="math-enrichment.html">Math Enrichment</a></li>
+          <li><a href="math-challenge.html">Math Challenge</a></li>
+          <li><a href="math-contest.html">Math Contest</a></li>
+          <li><a href="reading-challenge.html">Reading Challenge</a></li>
+          <li><a href="reflections.html">Reflections</a></li>
+          </ul>
+        </li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">Resources</button>
+          <ul class="dropdown-menu">
+          <li><a href="forms.html">Forms</a></li>
+          <li><a href="flyers.html">Flyers</a></li>
+          <li><a href="photos.html">Photos</a></li>
+          <li><a href="links.html">Links</a></li>
+          </ul>
+        </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  
+
+  <main class="content">
+    <h1>Suggestion Box</h1>
+<p>Have an idea for an event, a program, or a way the PTA could better support Ben Franklin students, staff, and families? We'd love to hear it! Suggestions go directly to the PTA board.</p>
+<p><a href="https://forms.cloud.microsoft/r/MSVMVH6hpY" class="btn">Open the Suggestion Form</a></p>
+<div class="form-embed">
+<iframe src="https://forms.cloud.microsoft/r/MSVMVH6hpY?embed=true" title="PTA Suggestion Box form"></iframe>
+</div>
+<p>Prefer email? Reach us anytime at <a href="mailto:communications@mybenfranklinpta.org">communications@mybenfranklinpta.org</a>.</p>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Ben Franklin PTA &middot; <a href="mailto:communications@mybenfranklinpta.org">communications@mybenfranklinpta.org</a> &middot; <a href="https://www.facebook.com/mybenfranklinpta">Facebook</a> &middot; <a href="https://chat.whatsapp.com/CRRlQh3mkrl2XYRpvqZC3M?mode=gi_t">WhatsApp</a></p>
+  </footer>
+
+  <script>
+    document.querySelectorAll(".nav-dropdown-toggle").forEach(function (btn) {
+      btn.addEventListener("click", function (e) {
+        e.stopPropagation();
+        var li = btn.closest(".nav-dropdown");
+        var isOpen = li.classList.contains("open");
+        document.querySelectorAll(".nav-dropdown.open").forEach(function (el) {
+          el.classList.remove("open");
+          el.querySelector(".nav-dropdown-toggle").setAttribute("aria-expanded", "false");
+        });
+        if (!isOpen) {
+          li.classList.add("open");
+          btn.setAttribute("aria-expanded", "true");
+        }
+      });
+    });
+    document.addEventListener("click", function () {
+      document.querySelectorAll(".nav-dropdown.open").forEach(function (el) {
+        el.classList.remove("open");
+        el.querySelector(".nav-dropdown-toggle").setAttribute("aria-expanded", "false");
+      });
+    });
+  </script>
+</body>
+</html>

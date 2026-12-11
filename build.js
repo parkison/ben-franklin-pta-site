@@ -23,6 +23,7 @@ const NAV = [
     children: [
       { type: "page", slug: "membership" },
       { type: "page", slug: "volunteering" },
+      { type: "page", slug: "suggestions" },
     ],
   },
   { type: "page", slug: "calendar" },

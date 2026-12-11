@@ -13,17 +13,20 @@ Printable flyers for PTA events. Save the image to your phone or computer, then 
 
 [View full-size image](assets/images/flyers/whatsapp-channel-flyer.png)
 
-## International Night — Photo Share
-
-![International Night Photo Share flyer](assets/images/flyers/international-night-photo-flyer.png)
-
-[View full-size image](assets/images/flyers/international-night-photo-flyer.png)
-
 ## Classroom Parties — Photo Share
 
 ![Classroom Parties Photo Share flyer](assets/images/flyers/classroom-parties-photo-flyer.png)
 
 [View full-size image](assets/images/flyers/classroom-parties-photo-flyer.png)
+
+<details>
+<summary>Flyers for Past Events</summary>
+
+## International Night — Photo Share
+
+![International Night Photo Share flyer](assets/images/flyers/international-night-photo-flyer.png)
+
+[View full-size image](assets/images/flyers/international-night-photo-flyer.png)
 
 ## Ninja Warrior Run — Photo Share
 
@@ -48,3 +51,5 @@ Printable flyers for PTA events. Save the image to your phone or computer, then 
 ![Welcome Back Coffee Morning Photo Share flyer](assets/images/flyers/welcome-back-coffee-morning-photo-flyer.png)
 
 [View full-size image](assets/images/flyers/welcome-back-coffee-morning-photo-flyer.png)
+
+</details>

@@ -15,11 +15,11 @@ This is where the most happens! Event announcements, volunteer needs, and remind
 
 </div>
 
-# Welcome Back, Eagles!
+# Happy Holidays, Eagles!
 
-We are excited to welcome all new and returning families to Ben Franklin for the **2026–2027 school year**! The Ben Franklin PTA has been working hard behind-the-scenes to prepare for a great year for all students, staff, and the Franklin community. We're so glad you're here and look forward to meeting you!
+Wishing all of our Ben Franklin families a warm and joyful **holiday season**! The Ben Franklin PTA is grateful for every student, staff member, and family who has made the **2026–2027 school year** so special so far, and we've been busy behind-the-scenes planning more great things for the new year. Thank you for being part of our Franklin community!
 
-The Ben Franklin PTA is looking forward to continuing to support the Franklin community this year. We have many ways that you can get involved – join the PTA, [volunteer your time](volunteering.html), donate funds, and sign up for our mailing list and Facebook page to stay informed about what the PTA is up to and opportunities for you to get involved.
+The Ben Franklin PTA is looking forward to continuing to support the Franklin community through the winter and beyond. We have many ways that you can get involved – join the PTA, [volunteer your time](volunteering.html), donate funds, and sign up for our mailing list and Facebook page to stay informed about what the PTA is up to and opportunities for you to get involved.
 
 **Show your Franklin pride!** The Back-to-School Spiritwear Sale is in its final weeks, with up to 35% off sitewide. [Shop Spirit Wear](https://1stplace.sale/100090).
 

@@ -7,6 +7,12 @@ slug: flyers
 
 Printable flyers for PTA events. Save the image to your phone or computer, then print or share it.
 
+## Join Our PTA WhatsApp Channel
+
+![Join Our PTA WhatsApp Channel flyer](assets/images/flyers/whatsapp-channel-flyer.png)
+
+[View full-size image](assets/images/flyers/whatsapp-channel-flyer.png)
+
 ## International Night — Photo Share
 
 ![International Night Photo Share flyer](assets/images/flyers/international-night-photo-flyer.png)

@@ -5,14 +5,34 @@ slug: index
 hero: assets/images/go-eagles.jpg
 hero_alt: Go Eagles yard sign made by a student
 ---
-<div class="callout whatsapp">
+<div class="cta-tiles">
+<div class="cta-tile cta-whatsapp">
 
-## Join Our PTA WhatsApp Channel
+## Join Our WhatsApp
 
-This is where the most happens! Event announcements, volunteer needs, and reminders show up here first.
+Event announcements, volunteer needs, and reminders show up here first.
 
 <a href="https://chat.whatsapp.com/CRRlQh3mkrl2XYRpvqZC3M?mode=gi_t" class="btn">Join on WhatsApp</a>
 
+</div>
+<div class="cta-tile cta-newsletter">
+
+## Get the Newsletter
+
+PTA news, upcoming events, and registration links delivered to your inbox.
+
+<a href="https://benfranklinpta.subscribepage.io" class="btn">Sign Up</a>
+
+</div>
+<div class="cta-tile cta-join">
+
+## Join the PTA
+
+Support our students and staff, and get priority registration for enrichment classes.
+
+<a href="https://mybenfranklinpta.givebacks.com/shop" class="btn">Join Now</a>
+
+</div>
 </div>
 
 # Happy Holidays, Eagles!

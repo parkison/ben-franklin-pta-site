@@ -354,17 +354,69 @@ body {
   border: 0;
 }
 
-.callout.whatsapp {
-  background: #e9f8ee;
-  border-color: #25d366;
-  margin-top: 0;
+
+/* Homepage: three side-by-side call-to-action tiles */
+.cta-tiles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  width: min(1040px, calc(100vw - 2rem));
+  margin: 0 0 2.5rem 50%;
+  transform: translateX(-50%);
 }
 
-.callout.whatsapp .btn {
-  background: #1fa855;
-  color: #fff;
+.cta-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #dbe3ee;
+  border-top: 6px solid var(--accent);
+  border-radius: 12px;
+  padding: 1.5rem 1.25rem 1.25rem;
+  box-shadow: 0 2px 10px rgba(29, 78, 137, 0.08);
 }
 
-.callout.whatsapp .btn:hover {
-  background: #178a45;
+.cta-tile h2 {
+  margin: 0 0 0.5rem;
+  white-space: nowrap;
+  border-bottom: none;
+  padding-bottom: 0;
+  font-size: 1.35rem;
+}
+
+.cta-tile p {
+  margin: 0 0 1rem;
+  flex-grow: 1;
+}
+
+.cta-tile p:last-child {
+  margin: 0;
+  flex-grow: 0;
+}
+
+.content .cta-tile a.btn {
+  background: var(--accent);
+  color: var(--accent-text);
+  font-size: 1rem;
+  padding: 0.75rem 1.5rem;
+  white-space: nowrap;
+}
+
+.content .cta-tile a.btn:hover {
+  filter: brightness(0.92);
+}
+
+.cta-whatsapp { --accent: #1fa855; --accent-text: #fff; }
+.cta-newsletter { --accent: var(--pta-blue); --accent-text: #fff; }
+.cta-join { --accent: var(--pta-gold); --accent-text: var(--pta-blue); }
+
+@media (max-width: 760px) {
+  .cta-tiles {
+    grid-template-columns: 1fr;
+    width: auto;
+    margin-left: 0;
+    transform: none;
+  }
 }

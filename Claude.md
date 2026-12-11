@@ -15,7 +15,7 @@ Signups and newsletters are handled by separate external tools (SignUp Genius, M
 - All internal links and asset paths are relative (no leading `/`), so the site also works by double-clicking `public/index.html` locally — no server needed.
 
 ## Current pages
-- **Home** (`content/home.md`) — hero banner image, welcome text, an Announcements section, and Get Involved quick links.
+- **Home** (`content/home.md`) — hero banner image, three side-by-side CTA tiles (WhatsApp / Newsletter / Join the PTA — `.cta-tiles` in `css/style.css`, built from nested `<div>` passthrough lines), welcome text, an Announcements section, and Get Involved quick links.
 - **About ▾** — Mission (`mission.md`), The Board (`board.md`), Standing Rules (`standing-rules.md`).
 - **Get Involved ▾** — Membership (`membership.md`, has a `.btn`-styled Join Now CTA), Volunteering (`volunteering.md`).
 - **Calendar** (`calendar.md`) — top-level nav item, not in a dropdown.

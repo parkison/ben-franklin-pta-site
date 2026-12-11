@@ -10,12 +10,9 @@ slug: calendar
 ### November 2026
 
 - **November 1 – December 10** — Lake Washington Schools Foundation [Winter Toy Drive](https://www.lwsf.org/winter-toy-drive)
-- **November 16 – December 1** — Pantry Pack Food Drive
-- **November 30** — 5th Grade Yearbook Cover Contest entries due
 
 ### December 2026
 
-- **December 3** — Hearing and Vision Screening, 9:00am–12:30pm ([volunteers needed](volunteering.html))
 - **December 10** — General Membership Meeting, 6:00pm (in-person)
 - **December 10** — Executive Board Meeting, 6:30pm
 - **December 10** — Yearbook Cover Contest winner announced
@@ -121,6 +118,9 @@ slug: calendar
 - **November 20** — Staff Appreciation event
 - **November 25** — Half day
 - **November 26–27** — Thanksgiving Break, no school
+- **November 16 – December 1** — Pantry Pack Food Drive
+- **November 30** — 5th Grade Yearbook Cover Contest entries due
+- **December 3** — Hearing and Vision Screening, 9:00am–12:30pm
 
 </details>
 

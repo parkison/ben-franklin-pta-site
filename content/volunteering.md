@@ -7,12 +7,6 @@ slug: volunteering
 
 We'd love your help! Volunteer sign-ups are managed through SignUp Genius. Current opportunities are listed below.
 
-## Hearing and Vision Screening — Thursday, December 3, 9:00 a.m.–12:30 p.m.
-
-The school nurse needs parent volunteers to help screen all students. Arrive at the library promptly at 9:00 a.m. for training. Snacks and coffee are provided. You don't need a medical background, but you do need to be an LWSD-approved volunteer.
-
-<a href="https://www.signupgenius.com/go/10C0F4CAFAB2BA1FAC34-53506860-health" class="btn">Sign Up to Volunteer</a>
-
 ## The Great Franklin Bake-Off — Tuesday, December 15
 
 Help make the holidays brighter and tastier for our amazing Franklin staff! Bring your best sweet treat — store-bought or homemade are both great; we just want the staff to have a range to choose from.

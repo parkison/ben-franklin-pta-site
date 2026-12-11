@@ -351,3 +351,18 @@ body {
   min-height: 500px;
   border: 0;
 }
+
+.callout.whatsapp {
+  background: #e9f8ee;
+  border-color: #25d366;
+  margin-top: 0;
+}
+
+.callout.whatsapp .btn {
+  background: #1fa855;
+  color: #fff;
+}
+
+.callout.whatsapp .btn:hover {
+  background: #178a45;
+}

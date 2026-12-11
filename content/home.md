@@ -5,6 +5,16 @@ slug: index
 hero: assets/images/go-eagles.jpg
 hero_alt: Go Eagles yard sign made by a student
 ---
+<div class="callout whatsapp">
+
+## Join Our PTA WhatsApp Channel
+
+This is where the most happens! Event announcements, volunteer needs, and reminders show up here first.
+
+<a href="https://chat.whatsapp.com/CRRlQh3mkrl2XYRpvqZC3M?mode=gi_t" class="btn">Join on WhatsApp</a>
+
+</div>
+
 # Welcome Back, Eagles!
 
 We are excited to welcome all new and returning families to Ben Franklin for the **2026–2027 school year**! The Ben Franklin PTA has been working hard behind-the-scenes to prepare for a great year for all students, staff, and the Franklin community. We're so glad you're here and look forward to meeting you!
@@ -16,10 +26,6 @@ The Ben Franklin PTA is looking forward to continuing to support the Franklin co
 ## Announcements
 
 **Thank you for an amazing Ninja Warrior Run!** Thanks to our incredible community, we **exceeded our fundraising goal** — and yes, that means **Carnival is coming back in the spring!** A huge thank-you to every donor and to the 58 volunteers who set up, ran, and cleaned up the obstacle course. [Read more](donate.html)
-
-**Pantry Pack Food Drive — last day December 1.** Donate small, individually packed foods (mac & cheese cups, Top Ramen, granola bars, fruit cups, crackers, instant oatmeal) to help feed students in our district. Questions? Email [lapierce@lwsd.org](mailto:lapierce@lwsd.org) or [bbaker@lwsd.org](mailto:bbaker@lwsd.org).
-
-**Hearing and Vision Screening — Thursday, December 3.** The school nurse needs parent volunteers from 9:00 a.m. to 12:30 p.m. No medical background is needed, but you must be an LWSD-approved volunteer. [Sign up to volunteer](volunteering.html)
 
 **Winter Toy Drive — through December 10.** The Lake Washington Schools Foundation is collecting new, unwrapped toys for ages 5–18, especially teens. [Donate or find drop-off locations](https://www.lwsf.org/winter-toy-drive)
 
